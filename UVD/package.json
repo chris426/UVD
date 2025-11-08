@@ -1,0 +1,37 @@
+{
+  "name": "ultravioleta-dao-app",
+  "version": "1.0.0",
+  "description": "Gamificación, reputación y recompensas para Ultravioleta DAO",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.0.0",
+    "clsx": "^2.0.0",
+    "ethers": "^6.9.0",
+    "framer-motion": "^10.16.0",
+    "hono": "^4.10.4",
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tailwind-merge": "^2.0.0",
+    "viem": "^2.0.0",
+    "wagmi": "^2.0.0",
+    "x402-hono": "^0.7.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "autoprefixer": "^10.4.0",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.0.0",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.3.0",
+    "typescript": "^5.2.0"
+  }
+}
